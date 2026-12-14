@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-14T01:49:27.000Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -36,17 +36,6 @@
       "sha256": "fd27cf3e0dae2bad8d58a31a3ed303a101816cc43626a7b9a0a1c6fb19758233"
     },
     {
-      "name": "Komari Mercedes-AMG",
-      "short": "amg-race-control",
-      "description": "Mercedes-AMG PETRONAS F1 Race Control 风格的 Komari 监控主题 / Mercedes-AMG PETRONAS F1 Race Control theme for Komari Monitor",
-      "version": "1.1.0",
-      "author": "Jett Hayes",
-      "url": "https://github.com/JettHayes/Komari-Mercedes-AMG",
-      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/JettHayes/Komari-Mercedes-AMG/main/public/assets/example1l.png",
-      "download": "https://gh-proxy.com/https://github.com/JettHayes/Komari-Mercedes-AMG/releases/download/v1.1.0/Komari-Mercedes-AMG-theme.zip",
-      "sha256": "7d813a61d0436e4c5db01854b55221a788ee332912d493c0cd30843ecf762d5a"
-    },
-    {
       "name": "Komari Animal Island",
       "short": "AnimalIsland",
       "description": "使用 Animal Island UI 构建的温暖游戏风简单的 Komari 监控主题。",
@@ -56,6 +45,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/imbigbomb/komari-animal-island/main/preview.png",
       "download": "https://gh-proxy.com/https://github.com/imbigbomb/komari-animal-island/releases/download/v1.0.6/AnimalIsland-1.0.6.zip",
       "sha256": "ec4b71cb8679e69919f1653f5ed8803881738e243b931cb6b38c6e8d0b749c13"
+    },
+    {
+      "name": "镜界 · Aperture",
+      "short": "aperture",
+      "description": "镜界 · Aperture — 液态玻璃与深浅双空间风格的 Komari 节点监控主题 / Aperture — Liquid Glass & Spatial Dual-Theme for Komari Monitor",
+      "version": "2.0.0",
+      "author": "Jett Hayes",
+      "url": "https://github.com/JettHayes/komari-aperture",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/JettHayes/komari-aperture/main/docs/images/komari-spatial-glass-showcase.png",
+      "download": "https://gh-proxy.com/https://github.com/JettHayes/komari-aperture/releases/download/v2.0.0/komari-aperture-theme.zip",
+      "sha256": "31f5527398e92c345e95449ef5e8b0b4f8a47181ec2414e1a48775e6200f3231"
     },
     {
       "name": "Komari Theme ASCII",
@@ -69,15 +69,26 @@
       "sha256": "1215c4caf798dba5a0ab50754bb9a9c6c93b55e10ee224fa246ddb0301dae96a"
     },
     {
+      "name": "komari-asciiterm",
+      "short": "asciiterm",
+      "description": "全字符终端风格 Komari 主题：等宽框线面板、字符量表、三网延迟字符网格、可旋转节点地球与灵鲤水面，并支持内容与字符共融的全字符模式。 / Terminal-style Komari theme built from monospace characters, with a rotatable node globe and a living koi pond.",
+      "version": "1.7.1",
+      "author": "jynn77",
+      "url": "https://github.com/jynn77/komari-asciiterm",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/jynn77/komari-asciiterm/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/jynn77/komari-asciiterm/releases/download/v1.7.1/komari-asciiterm-theme.zip",
+      "sha256": "6e9930b76c0660c682d8bdcfec98b467ff569c72dfca71c0989a14dd4e2cf2f7"
+    },
+    {
       "name": "Atlas",
       "short": "Atlas",
       "description": "Atlas — Komari theme with independent reset schedules and native-currency node billing",
-      "version": "0.0.10",
+      "version": "0.0.12",
       "author": "MagnetOscar",
       "url": "https://github.com/MagnetOscar/Atlas",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/MagnetOscar/Atlas/personal/main/docs/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/MagnetOscar/Atlas/releases/download/atlas-v0.0.10/komari-theme-Atlas-build-ce87497.zip",
-      "sha256": "9d7dcc3fba73521dd31f312c316d07436357fe17bcdd8ea99eb408ff66e666cb"
+      "download": "https://gh-proxy.com/https://github.com/MagnetOscar/Atlas/releases/download/atlas-v0.0.12/komari-theme-Atlas-build-2d79d7f.zip",
+      "sha256": "fb5b3f9fae876b438c98bb0327772eac65a14bbb5c2732ab14cb814de05560ed"
     },
     {
       "name": "亚托莉 · 我挚爱的服务器 / ATRI -My Dear Servers-",
@@ -89,6 +100,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/qch7/komari-theme-atri/main/preview.png",
       "download": "https://gh-proxy.com/https://github.com/qch7/komari-theme-atri/releases/download/v1.0.3/komari-theme-ATRI-v1.0.3.zip",
       "sha256": "32f98d1784239ceac0e70818a286afcbbc9181cf51662e4a5a22dffedcc6223b"
+    },
+    {
+      "name": "Bento · 便当",
+      "short": "bento",
+      "description": "模块化便当格监控主题：分区圆角小组件、独立配色指标格、地区一键筛选、多卡 GPU 与深浅双色模式，适配 Komari 1.6.2+ / Modular bento-grid dashboard with compartmentalized metric cells, region filter, multi-GPU support & light/dark modes for Komari 1.6.2+.",
+      "version": "1.0.0",
+      "author": "ruruamour",
+      "url": "https://github.com/ruruamour/komari-theme-bento",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/ruruamour/komari-theme-bento/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/ruruamour/komari-theme-bento/releases/download/v1.0.0/komari-bento.zip",
+      "sha256": "4f14953742fa7c6e9764c25e96848c85d97f4e52b1ad46bf951fce48a0691c3b"
     },
     {
       "name": "komari-theme-blackwhite",
@@ -124,15 +146,26 @@
       "sha256": "a0d1a576a7a728480e5fc4ff50015958f40ef88052e992297883cfdab19f2224"
     },
     {
+      "name": "komari-btop",
+      "short": "btop-char",
+      "description": "btop++ 风格的全字符监控看板：十字框线面板、盲文点阵波形、分段量表与热键状态栏，含 fleet / monitor / details 三个视图。 / A btop++-style dashboard built entirely from monospace characters, with fleet, monitor and details views.",
+      "version": "1.1.1",
+      "author": "jynn77",
+      "url": "https://github.com/jynn77/komari-btop",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/jynn77/komari-btop/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/jynn77/komari-btop/releases/download/v1.1.1/komari-btop-char-theme.zip",
+      "sha256": "a7bf39771ea9ec4d2c909c3ac36e18e528ffd17fdea1030cecec558f6f4c1b1b"
+    },
+    {
       "name": "Btop Minimal",
       "short": "btop-minimal",
       "description": "A minimal btop-inspired Komari monitor theme.",
-      "version": "1.6.21",
+      "version": "1.7.4",
       "author": "Tao",
       "url": "https://github.com/yt1988/komari-btop-minimal",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/yt1988/komari-btop-minimal/master/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/yt1988/komari-btop-minimal/releases/download/v1.6.21/komari-btop-minimal.zip",
-      "sha256": "ae2d27cdb7637d13dedf251ab6c6a05c879daf159bb10b888bd69228f743dcfa"
+      "download": "https://gh-proxy.com/https://github.com/yt1988/komari-btop-minimal/releases/download/v1.7.4/komari-btop-minimal.zip",
+      "sha256": "f1ade873fb20c2245f2c202317409dcefd509853e817a8cab8b4c48f128ffed0"
     },
     {
       "name": "btop++ 极客终端",
@@ -166,15 +199,15 @@
         "zh-CN": "赛博朋克命令终端主题，带 3D 地球与 HUD 风格节点卡片。",
         "en": "A cyberpunk command terminal theme with an interactive 3D globe and HUD-style node cards."
       },
-      "version": "1.5.6",
+      "version": "1.5.7",
       "author": {
         "zh-CN": "WayJam",
         "en": "WayJam"
       },
       "url": "https://github.com/wayjam/komari-theme-commander",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/wayjam/komari-theme-commander/refs/heads/main/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/wayjam/komari-theme-commander/releases/download/v1.5.6/komari-theme-commander%401.5.6.zip",
-      "sha256": "a851ab842a69f0859f561773c261222795c0fb831126e9082165c1b85d07be8a"
+      "download": "https://gh-proxy.com/https://github.com/wayjam/komari-theme-commander/releases/download/v1.5.7/komari-theme-commander%401.5.7.zip",
+      "sha256": "7784308336bddc7eb93ec5aeb2184e1d66c07e7df1e4b266ba735d8f84d41ad4"
     },
     {
       "name": {
@@ -222,12 +255,12 @@
       "name": "Komari Emerald Insights · 翡翠洞察",
       "short": "emerald-insights",
       "description": "现代翡翠风格全功能监控主题：集成资源概览大盘、30天在线率、IP质量与流媒体/AI解锁一览（支持查看详细评分与能力）、流量重置趋势以及节点成本与续费分析。 / Modern emerald theme featuring Resource Insights, 30-day availability, IP quality & streaming unlock overview, traffic reset trends, and VPS cost/renewal analytics.",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "author": "Chen017",
       "url": "https://github.com/Chen017/komari-theme-emerald-insights",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/Chen017/komari-theme-emerald-insights/master/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.2.1/komari-theme-emerald-insights.zip",
-      "sha256": "c3ef8ac67f7b8510de4ace5991e8e4f0f24e002960686084aefabc499abc693d"
+      "download": "https://gh-proxy.com/https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.2.2/komari-theme-emerald-insights.zip",
+      "sha256": "518c84486ba7fc922d82e65906623e0c9731c6f03b466da811e89d713e10d596"
     },
     {
       "name": "Glassmorphism Enhanced",
@@ -266,12 +299,12 @@
       "name": "Komari Glassmorphism Plus",
       "short": "glassmorphism-plus",
       "description": "A customized Glassmorphism theme for Komari, based on the original theme by sanrokamlan.",
-      "version": "3.0.2",
+      "version": "3.1.0",
       "author": "VoyagerProbe",
       "url": "https://github.com/VoyagerProbe/Glassmorphism-Plus",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/VoyagerProbe/Glassmorphism-Plus/main/docs/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/VoyagerProbe/Glassmorphism-Plus/releases/download/v3.0.2/Glassmorphism-Plus-release-3.0.2.zip",
-      "sha256": "c10ca2d27f81ad8c6b28f75d7ed82a3012a4fd6411d78af0af52c18fcb0fffd0"
+      "download": "https://gh-proxy.com/https://github.com/VoyagerProbe/Glassmorphism-Plus/releases/download/v3.1.0/Glassmorphism-Plus-release-3.1.0.zip",
+      "sha256": "f3faffb346c408e070488bab9b20658d683e5f0f4a7d29cb1ab7f53697fda3f8"
     },
     {
       "name": "Komari Glassmorphism TS",
@@ -296,6 +329,28 @@
       "sha256": "9d5db8016d50c356f371077c6c5b300ae105065aba8c6e377f2d1e6e382c14ff"
     },
     {
+      "name": "字景 · Glyphscape",
+      "short": "glyphscape",
+      "description": "字符场景主题：锦鲤/幽灵双场景、点阵地球仪、延迟色块与双币折算，支持简繁英三语。移植自 Ethan2258/monitor-theme-Glyphscape。 / ASCII-scene theme for Komari: koi pond and wraith realm, a dotted globe, latency strips and dual-currency costs.",
+      "version": "1.0.0",
+      "author": "baranwang",
+      "url": "https://github.com/baranwang/komari-theme-glyphscape",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/baranwang/komari-theme-glyphscape/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/baranwang/komari-theme-glyphscape/releases/download/v1.0.0/komari-theme-glyphscape.zip",
+      "sha256": "f34a2f06defc168f4dd4d415aa7aa8a241521650ff50358d51f660272611419b"
+    },
+    {
+      "name": "Glyphscape 字景",
+      "short": "glyphscape-koi",
+      "description": "字符场景主题（Komari 移植版）：锦鲤 / 灵鲤 / 幽灵三套场景、点阵地球仪、三网延迟与双币折算。 / Glyphscape for Komari: three ASCII scenes, a dot-matrix globe, tri-carrier latency and dual-currency cost.",
+      "version": "1.1.7",
+      "author": "jynn77",
+      "url": "https://github.com/jynn77/komari-glyphscape",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/jynn77/komari-glyphscape/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/jynn77/komari-glyphscape/releases/download/v1.1.7/komari-glyphscape-koi-theme.zip",
+      "sha256": "6ec0c5735e1cc3e19ecd3e6152f2f3dc4ee59bd1c55768cd0e7505e05dcbb5c2"
+    },
+    {
       "name": "Horizon",
       "short": "horizon",
       "description": "高密度控制台风格的 Komari 主题：集群总览、节点卡片、流量周期与校准、延迟探针与丢包率、历史图表，中英双语，自定义字体与背景。A dense console-style Komari theme with cluster overview, node cards, traffic cycles, latency probes and packet loss, history charts, zh/en UI.",
@@ -305,6 +360,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/Dowsion-dev/Komari-Theme-Horizon/main/preview.png",
       "download": "https://gh-proxy.com/https://github.com/Dowsion-dev/Komari-Theme-Horizon/releases/download/v1.10.0/Komari-Theme-Horizon-v1.10.0.zip",
       "sha256": "31a3ad69ed3fb29f9f8aba591578b90bf31219c44153c60bc1f1e3e525afa684"
+    },
+    {
+      "name": "Horizon Neo",
+      "short": "horizon-neo",
+      "description": "高密度控制台风格的 Komari 主题：集群总览、节点卡片、流量周期与校准、延迟探针与丢包率、历史图表，中英双语，自定义字体与背景。A dense console-style Komari theme with cluster overview, node cards, traffic cycles, latency probes and packet loss, history charts, zh/en UI.",
+      "version": "1.10.4",
+      "author": "imrelax (based on Dowsion’s Horizon)",
+      "url": "https://github.com/imrelax/Komari-Theme-Horizon-Neo",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/imrelax/Komari-Theme-Horizon-Neo/aca827503045790bc49331298184df86012918b0/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/imrelax/Komari-Theme-Horizon-Neo/releases/download/v1.10.4/Komari-Theme-Horizon-Neo-v1.10.4.zip",
+      "sha256": "831ff893da4d564e4fbd4d61f8a79547897e4594daea4ae426f055cf305b0604"
     },
     {
       "name": "ServerStatus-Hotaru",
@@ -438,12 +504,23 @@
       "name": "Komari Observatory",
       "short": "LeoNetLab",
       "description": "A soft, responsive observatory theme for Komari with live telemetry, globe and Ping analytics.",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "author": "LeoNetLab",
       "url": "https://github.com/LeonR-92/komari-theme-leonetlab",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/LeonR-92/komari-theme-leonetlab/main/docs/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.6.2/komari-theme-leonetlab-build-v1.6.2.zip",
-      "sha256": "6d3330b7b56fa557a9f6adcb1693fd2f0550918f3eca5e24f96128cd3e08a395"
+      "download": "https://gh-proxy.com/https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.7.0/komari-theme-leonetlab-build-v1.7.0.zip",
+      "sha256": "2ae8a397f37803496c39a60ec4244ebe72caac59793a9d44d75fed83c33d8d1e"
+    },
+    {
+      "name": "Liberty City · 自由城",
+      "short": "LibertyCity",
+      "description": "GTA V / SecuroServ 风格双视觉探针主题：GTA 夜色办公室与 Atlas 浅色面板，含电影级开场、全球雷达、天基炮探针与线路历史 · by sanqixy",
+      "version": "1.2.2",
+      "author": "sanqixy",
+      "url": "https://github.com/sanqixy-sudo/komari-theme-liberty-city",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/sanqixy-sudo/komari-theme-liberty-city/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/sanqixy-sudo/komari-theme-liberty-city/releases/download/v1.2.2/LibertyCity-v1.2.2.zip",
+      "sha256": "6c0beb89a63e740b533158a989bd8a6ce33af33fdc50188b9dc1abaf186206a8"
     },
     {
       "name": "Komari Theme Light",
@@ -513,12 +590,12 @@
       "name": "Komari Material",
       "short": "Material",
       "description": "A Material Design 3 theme for Komari Monitor",
-      "version": "1.5.3",
+      "version": "1.6.1",
       "author": "Liebesfreud",
       "url": "https://github.com/Liebesfreud/Komari-Material",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/Liebesfreud/Komari-Material/main/docs/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/Liebesfreud/Komari-Material/releases/download/release-v1.5.3/komari-theme-material-build-9ee7148.zip",
-      "sha256": "81d9e18e5499bebf3075ea9b1866dada6cfb403dba1c5a4f8fe5c711e885fd9d"
+      "download": "https://gh-proxy.com/https://github.com/Liebesfreud/Komari-Material/releases/download/release-v1.6.1/komari-theme-material-build-36e73e2.zip",
+      "sha256": "13a9a06d97f345522ed046b76028626576fa13c46b2b4d48bd4663e6d66165b5"
     },
     {
       "name": "Midnight Observatory",
@@ -598,6 +675,17 @@
       "sha256": "60e2f2e42ae8a8921972adeec74c5920e7501d1c6ca3a070149ecf01f7e092b4"
     },
     {
+      "name": "RiNG Monitor · MyGO!!!!! Night Live",
+      "short": "mygo",
+      "description": "BanG Dream! It's MyGO!!!!! 雨夜舞台主题：4K 超采样底图、三网 20 段实时脉冲探针、8 套官方角色应援配色 × 深浅双模式、详情页实时仪表摘要、极速丝滑交互。",
+      "version": "2.2.0",
+      "author": "HlONGlin",
+      "url": "https://github.com/HlONGlin/komari-theme-mygo",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/HlONGlin/komari-theme-mygo/main/preview.jpg",
+      "download": "https://gh-proxy.com/https://github.com/HlONGlin/komari-theme-mygo/releases/download/v2.2.0/komari-theme-mygo-v2.2.0.zip",
+      "sha256": "4fd243e78cdea88f237e524b9c7976d47171b0a46617c7a92bcbe155b0db171f"
+    },
+    {
       "name": "Komari Naive",
       "short": "Naive",
       "description": "A Naive UI theme for Komari.",
@@ -618,15 +706,26 @@
         "zh-CN": "电子二次元监控面板主题，融合动漫 HUD 与稳定性面板。",
         "en": "An anime HUD and light sci-fi Komari dashboard with a built-in stability panel."
       },
-      "version": "2.1.1",
+      "version": "2.2.0",
       "author": {
         "zh-CN": "Miuler",
         "en": "Miuler"
       },
       "url": "https://github.com/saladinxp/komari-nano-muse",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/saladinxp/komari-nano-muse/refs/heads/main/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/saladinxp/komari-nano-muse/releases/download/v2.1.1/nanomuse-2.1.1.zip",
-      "sha256": "71a4ab54d09ba261e3cbe6c8a049cded6b595c93231bd0bfad74e9f9fe302869"
+      "download": "https://gh-proxy.com/https://github.com/saladinxp/komari-nano-muse/releases/download/v2.2.0/nanomuse-2.2.0.zip",
+      "sha256": "cec4b1da057fcd59148dfbb545d51823e39f4edd96fd5fd1c037be2207843ef1"
+    },
+    {
+      "name": "Nebula · 星云",
+      "short": "nebula",
+      "description": "深空玻璃质感暗色监控主题：点阵世界地图、实时带宽曲线、环形仪表与完整历史图表 / Deep-space glass dark dashboard with dot-matrix world map, live bandwidth and ring gauges.",
+      "version": "1.0.0",
+      "author": "ruruamour",
+      "url": "https://github.com/ruruamour/komari-theme-nebula",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/ruruamour/komari-theme-nebula/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/ruruamour/komari-theme-nebula/releases/download/v1.0.0/komari-nebula.zip",
+      "sha256": "d0574c9b280c94e718d77991f2eb99a3e2a283da018fa46446f4ab9ecc27941d"
     },
     {
       "name": "Komari Next",
@@ -705,12 +804,12 @@
       "name": "Pane",
       "short": "pane",
       "description": "基于 Solid Glass 设计系统的厚重烟熏玻璃风格 Komari 监控主题 / A Solid Glass theme for Komari Monitor",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "Prstra",
       "url": "https://github.com/PRSSTRA/komari-theme-pane",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/PRSSTRA/komari-theme-pane/main/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/PRSSTRA/komari-theme-pane/releases/download/v1.0.4/komari-theme-pane-1.0.4.zip",
-      "sha256": "eb8966ee7a0663a4e50846b1c38f9b0f781d82c4865f2a9e1f116a2972f9cb42"
+      "download": "https://gh-proxy.com/https://github.com/PRSSTRA/komari-theme-pane/releases/download/v1.0.5/komari-theme-pane-1.0.5.zip",
+      "sha256": "9ae7fb4ea55d37e8dbd72b6b04c0a6016c1bb2ef4d3bd3cfbee1ed84eb80ba10"
     },
     {
       "name": {
@@ -731,6 +830,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/woodchen-ink/komari-paper/refs/heads/main/preview.png",
       "download": "https://gh-proxy.com/https://github.com/woodchen-ink/komari-paper/releases/download/v26.09.14/komari-paper-v26.09.14.zip",
       "sha256": "b4b33068c61236ebae6d460c113f0a0b6bde53ee802ba34de8ded6527eb7fb2a"
+    },
+    {
+      "name": "Phosphor · 终端",
+      "short": "phosphor",
+      "description": "复古终端风监控主题：tmux 状态栏、htop 节点表、btop 面板、盲文带宽图与 neofetch 详情页 / Retro terminal dashboard with tmux bar, htop table, btop panes, braille graphs and neofetch detail view.",
+      "version": "1.0.0",
+      "author": "ruruamour",
+      "url": "https://github.com/ruruamour/komari-theme-phosphor",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/ruruamour/komari-theme-phosphor/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/ruruamour/komari-theme-phosphor/releases/download/v1.0.0/komari-phosphor.zip",
+      "sha256": "99ed6cf3b46f71d87aca6180f198bfb34fc1e8dc5b9b59555b36fa532823401b"
     },
     {
       "name": "Komari Theme PurCarte",
@@ -848,6 +958,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/Tron521/komari-theme-statuswall/main/theme/preview.png",
       "download": "https://gh-proxy.com/https://github.com/Tron521/komari-theme-statuswall/releases/download/v2.6.6/StatusWall-2.6.6.zip",
       "sha256": "983d6faee8595cbf35d758cca899a9b6141fdc936fc90cbac3c2a051aed31132"
+    },
+    {
+      "name": "Timefall · 时间雨",
+      "short": "Timefall",
+      "description": "时间雨晴雨场景、点阵地图、地区聚合、服务器总览、30天可用率与内置音乐。参考 Meridian 移植 · by sanqixy",
+      "version": "0.3.2",
+      "author": "sanqixy",
+      "url": "https://github.com/sanqixy-sudo/komari-theme-timefall",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/sanqixy-sudo/komari-theme-timefall/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/sanqixy-sudo/komari-theme-timefall/releases/download/v0.3.2/Timefall-v0.3.2.zip",
+      "sha256": "88c973dad824d601afbf8fe0e61245ec5e33323c1f734d75a2a54642f2f68843"
     },
     {
       "name": "Transit",
