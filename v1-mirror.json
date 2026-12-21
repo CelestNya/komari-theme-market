@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T01:49:27.000Z",
+  "updated_at": "2026-12-20T08:07:26.000Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -111,6 +111,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/ruruamour/komari-theme-bento/main/preview.png",
       "download": "https://gh-proxy.com/https://github.com/ruruamour/komari-theme-bento/releases/download/v1.0.0/komari-bento.zip",
       "sha256": "4f14953742fa7c6e9764c25e96848c85d97f4e52b1ad46bf951fce48a0691c3b"
+    },
+    {
+      "name": "Komari BlackIce",
+      "short": "BlackIce",
+      "description": "A Black Ice inspired theme for Komari",
+      "version": "1.0.1",
+      "author": "MousseC",
+      "url": "https://github.com/MousseC/komari-theme-black-ice",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/MousseC/komari-theme-black-ice/master/docs/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/MousseC/komari-theme-black-ice/releases/download/v1.0.1/komari-theme-blackice-build-8341e1f.zip",
+      "sha256": "fc0901525a42f92d00182725379a45097e8d0aa4631aaabd76c0b8aa8ec9c54c"
     },
     {
       "name": "komari-theme-blackwhite",
@@ -468,6 +479,17 @@
       "sha256": "e557a5fe89eab5ec0b553f631511e499a01b611481e13771e8c5d3f8268b50ba"
     },
     {
+      "name": "Komari-NezhaBeautify",
+      "short": "Komari-NezhaBeautify",
+      "description": "Komari Nezha 风格主题 + 流量条 + 延迟/丢包条",
+      "version": "1.1.0",
+      "author": "Alilang",
+      "url": "https://github.com/gugetang/Komari-NezhaBeautify",
+      "preview": "https://gh-proxy.com/https://github.com/user-attachments/assets/b9cd88b2-8ac2-4e20-bde3-c32855e26cb5",
+      "download": "https://gh-proxy.com/https://github.com/gugetang/Komari-NezhaBeautify/releases/download/v1.1.0/Komari-NezhaBeautify-1.1.0.zip",
+      "sha256": "94eea29c45a4b87fe01f7f54a827e42a4e8878983646190cd3fa0c168b8c28bf"
+    },
+    {
       "name": "Komari Carbon",
       "short": "komari-theme-carbon",
       "description": "IBM Carbon + IBM Plex style Komari monitoring theme",
@@ -790,6 +812,28 @@
       "sha256": "1d8193d03f67e147abe2a4fc161dacb22499ed8db76e93ec7fdd54f2dabde8c2"
     },
     {
+      "name": "NodeStatus",
+      "short": "NodeStatus",
+      "description": "致敬经典行式探针的数据密度与工业控制台质感：分段进度条、等宽数字、行式节点列表与实时状态灯。",
+      "version": "1.0.4",
+      "author": "NodeStatus",
+      "url": "https://github.com/hausen1012/komari-nodestatus-theme",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/hausen1012/komari-nodestatus-theme/master/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/hausen1012/komari-nodestatus-theme/releases/download/v1.0.4/nodestatus-theme.zip",
+      "sha256": "22c9fea6a7f0489a12491e0a565a9684988ab70797e8042cecaeabbe73b3b1e3"
+    },
+    {
+      "name": "Komari-Theme-Obsidian-Cosmos",
+      "short": "obsidian-cosmos",
+      "description": "A live atlas of server health, traffic, and latency.",
+      "version": "0.1.2",
+      "author": "Colex · Adapted for Komari",
+      "url": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/Waneko71/Komari-Theme-Obsidian-Cosmos/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.2/Komari-Theme-Obsidian-Cosmos-0.1.2.zip",
+      "sha256": "c63a53be9b9e91ebe6826c282f80f2dfe4a3b310a4b9e885a33b84fd8752d507"
+    },
+    {
       "name": "Omarchy",
       "short": "omarchy",
       "description": "Omarchy-style terminal UI: ASCII banner effects, btop-like meters and graphs. / Omarchy 风格终端界面：ASCII 横幅动画、btop 风格的仪表与曲线。",
@@ -799,6 +843,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/with5/komari-theme-omarchy/main/preview.png",
       "download": "https://gh-proxy.com/https://github.com/with5/komari-theme-omarchy/releases/download/v1.0.4/omarchy.zip",
       "sha256": "12b4eed3ada4da4d8aa7cd4d8dd97c1bef589492cb24f5cc6e184bac246a6ead"
+    },
+    {
+      "name": "Komari Orbit",
+      "short": "Orbit",
+      "description": "交互式 ASCII 地球与环形文字，按地区查看节点、网络与流量。",
+      "version": "1.4.4",
+      "author": "handsomezhuzhu",
+      "url": "https://github.com/handsomezhuzhu/komari-theme-orbit",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/handsomezhuzhu/komari-theme-orbit/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/handsomezhuzhu/komari-theme-orbit/releases/download/v1.4.4/komari-theme-orbit-1.4.4.zip",
+      "sha256": "b27add6f1c95f067388a1495d9ed4ff8509071adaf24a98009effd2ac89aa36a"
     },
     {
       "name": "Pane",
@@ -936,6 +991,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/tfhmc/serverstatus/main/preview.png",
       "download": "https://gh-proxy.com/https://github.com/tfhmc/serverstatus/releases/download/v1.0.18/ServerStatus-v1.0.18.zip",
       "sha256": "50398035ab1179bb2df3c04857057072b0f955d65166811da1655d7d6e3441cc"
+    },
+    {
+      "name": "丝柯克 · 星渊",
+      "short": "Skirk",
+      "description": "Komari 液态玻璃主题。晨曦、白昼、晚霞、星夜随当地时间切换，支持节点分组滑动、实时资源与流量图表、互动看板娘。",
+      "version": "5.3.2",
+      "author": "IKUNHEIHIE",
+      "url": "https://github.com/IKUNHEIHIE/komari-theme-skirk",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/IKUNHEIHIE/komari-theme-skirk/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/IKUNHEIHIE/komari-theme-skirk/releases/download/v5.3.2/Skirk.zip",
+      "sha256": "b7043b1148664c087b303259ae05e9bb575c7300f8c2a42bce192b30fdd66186"
     },
     {
       "name": "Slate",
