@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T21:51:43.544Z",
+  "updated_at": "2026-12-29T01:11:29.733Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -39,12 +39,12 @@
       "name": "Komari Animal Island",
       "short": "AnimalIsland",
       "description": "使用 Animal Island UI 构建的温暖游戏风简单的 Komari 监控主题。",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "JeraldMaster",
       "url": "https://github.com/imbigbomb/komari-animal-island",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/imbigbomb/komari-animal-island/main/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/imbigbomb/komari-animal-island/releases/download/v1.0.6/AnimalIsland-1.0.6.zip",
-      "sha256": "ec4b71cb8679e69919f1653f5ed8803881738e243b931cb6b38c6e8d0b749c13"
+      "download": "https://gh-proxy.com/https://github.com/imbigbomb/komari-animal-island/releases/download/v1.0.7/AnimalIsland-1.0.7.zip",
+      "sha256": "5dc71cc52c573e153ca81068d3251676c279c085266c50195aa135c1c79ef1c3"
     },
     {
       "name": "镜界 · Aperture",
@@ -299,12 +299,12 @@
       "name": "Komari Glassmorphism",
       "short": "Glassmorphism",
       "description": "A Glassmorphism theme for Komari",
-      "version": "3.5.0",
+      "version": "3.5.1",
       "author": "sanrokamlan",
       "url": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism",
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/sanrokamlan-prog/komari-theme-Glassmorphism/refs/heads/main/docs/preview.png",
-      "download": "https://gh-proxy.com/https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism/releases/download/v3.5.0/komari-theme-Glassmorphism-build-2d5ca08.zip",
-      "sha256": "5ab8ddf9baf620545f39e3670882e8aaf7db5a4c88a324b1a45cfbcd36b59e1d"
+      "download": "https://gh-proxy.com/https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism/releases/download/v3.5.1/komari-theme-Glassmorphism-build-77c8f53.zip",
+      "sha256": "4d437fcd62ac62c90ee58974297ffce34ade2519da97eaa02c04f26884a79a40"
     },
     {
       "name": "Komari Glassmorphism Plus",
@@ -404,6 +404,17 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/jacob-bytes/komari-theme-ink/main/docs/preview.png",
       "download": "https://gh-proxy.com/https://github.com/jacob-bytes/komari-theme-ink/releases/download/v0.6.14/ink-build-a706123.zip",
       "sha256": "9703c7d84a5501b0731affad1e9babc608ea4b20a15e54dcecbd8ece11c85ebd"
+    },
+    {
+      "name": "水墨风Endfield",
+      "short": "InkEndfield",
+      "description": "水墨风Endfield · 水墨世界地图、地区筛选、延迟和丢包趋势、人民币月付汇总。支持 9 位干员的动态演出及浅色、护眼、水墨三种模式。",
+      "version": "4.1.0",
+      "author": "BloodYi",
+      "url": "https://github.com/BloodYi/Komari-Theme-InkEndfield",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/BloodYi/Komari-Theme-InkEndfield/v4.1.0/theme/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/BloodYi/Komari-Theme-InkEndfield/releases/download/v4.1.0/InkEndfield.zip",
+      "sha256": "3541a9a0d4033d40bb858ce5de6c80207a91a4fcfb37b319e682c1aa8968d26d"
     },
     {
       "name": "junimo",
@@ -1024,6 +1035,23 @@
       "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/Tron521/komari-theme-statuswall/main/theme/preview.png",
       "download": "https://gh-proxy.com/https://github.com/Tron521/komari-theme-statuswall/releases/download/v2.6.6/StatusWall-2.6.6.zip",
       "sha256": "983d6faee8595cbf35d758cca899a9b6141fdc936fc90cbac3c2a051aed31132"
+    },
+    {
+      "name": {
+        "zh-CN": "StickyNote 手写便利贴",
+        "en": "StickyNote"
+      },
+      "short": "StickyNote",
+      "description": {
+        "zh-CN": "手写便利贴 / 手账桌板风格的 Komari 探针主题：方格纸桌板、和纸胶带便利贴卡片、马克笔圆环仪表与手绘风延迟条，默认跟随系统明暗切换，含节点详情便签浮层。",
+        "en": "Handwritten sticky-note & sketchbook desk theme for Komari Monitor: grid-paper desk, washi-taped sticky-note cards, marker ring gauges and hand-drawn latency bars, follow-system light/dark mode, and a taped notebook detail sheet."
+      },
+      "version": "1.0.1",
+      "author": "httkkzxxx",
+      "url": "https://github.com/httkkzxxx/komari-theme-stickynote",
+      "preview": "https://gh-proxy.com/https://raw.githubusercontent.com/httkkzxxx/komari-theme-stickynote/main/preview.png",
+      "download": "https://gh-proxy.com/https://github.com/httkkzxxx/komari-theme-stickynote/releases/download/v1.0.1/komari-theme-stickynote.zip",
+      "sha256": "234eeabea5e5529b2e357253f512bf2f70ad5526b795b8c004e6c66a5ad22d03"
     },
     {
       "name": "Timefall · 时间雨",
